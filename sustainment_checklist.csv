@@ -1,0 +1,16 @@
+frequency,phase,task,responsible,kpi_target
+Daily,Shine,Sweep floor and remove debris from all aisles,Technician,
+Daily,Shine,Return all tools and parts to designated locations,Technician,
+Daily,Sort,Remove any items placed outside designated zones,Technician,
+Daily,Set_in_Order,Confirm all bins are returned to home position,Technician,
+Weekly,Sort,Conduct red-tag sweep for obsolete/excess items,Lead Tech,0 red-tag items outstanding
+Weekly,Set_in_Order,Verify all bin labels are readable and correctly placed,Lead Tech,100% labels readable
+Weekly,Set_in_Order,Check shadow boards and pick guides are accurate,Lead Tech,100% shadow boards accurate
+Weekly,Shine,"Inspect shelving for damage, spills, or safety hazards",Lead Tech,0 safety hazards open
+Weekly,Standardize,Confirm SOPs are current and posted at workstation,Lead Tech,100% SOPs current
+Weekly,Sustain,Complete 5S weekly audit scorecard and post results,Lead Tech,>=80% audit score
+Monthly,Sort,Review slow-moving SKUs for removal or reallocation,Supervisor,<2% slow-mover >90 days
+Monthly,Standardize,Update inventory layout map if any changes made,Supervisor,Layout map current
+Monthly,Standardize,Review colour coding compliance across all zones,Supervisor,>=90% colour compliance
+Monthly,Sustain,Review monthly audit trend and identify top 3 gaps,Supervisor,Top gaps documented
+Monthly,Sustain,Report 5S score to team and set improvement target,Supervisor,>= prev month score

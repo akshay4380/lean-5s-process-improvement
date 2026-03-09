@@ -1,0 +1,21 @@
+phase,criterion,score,max_score
+Sort,Unnecessary items present in work area,1,5
+Sort,Red-tag process in place,0,5
+Sort,Expired/obsolete parts clearly identified,1,5
+Sort,Only required quantities stored on-site,2,5
+Set_in_Order,Items stored at point of use,2,5
+Set_in_Order,Clear designated location for each item,1,5
+Set_in_Order,Frequency-of-use governs storage location,1,5
+Set_in_Order,Visual controls and shadow boards in use,0,5
+Shine,Area is clean and free of debris,3,5
+Shine,Cleaning schedule posted and followed,1,5
+Shine,Equipment in good working condition,3,5
+Shine,Spill containment measures in place,2,5
+Standardize,SOPs posted and current,1,5
+Standardize,Labelling consistent and readable,1,5
+Standardize,Colour coding system in use,0,5
+Standardize,Visual management tools deployed,1,5
+Sustain,Regular 5S audits conducted,0,5
+Sustain,Audit results tracked and displayed,0,5
+Sustain,Team trained on 5S principles,2,5
+Sustain,Management support visible,2,5

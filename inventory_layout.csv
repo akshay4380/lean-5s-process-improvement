@@ -1,0 +1,49 @@
+sku_id,description,weekly_picks,weight_kg,unit_cost,current_zone,optimal_zone,zone_change,current_retrieval_sec,optimal_retrieval_sec,time_saving_sec,weekly_time_saving_sec
+SKU-001,Lubricant,28,13.0,3.93,A,A,False,15,15,0,0
+SKU-002,Belt,7,9.4,143.99,B,D,True,22,50,-28,-196
+SKU-003,Fuse,8,5.0,118.04,A,C,True,15,35,-20,-160
+SKU-004,Bolt Kit,35,1.0,63.75,C,A,True,35,15,20,700
+SKU-005,Lubricant,14,4.7,35.32,D,C,True,50,35,15,210
+SKU-006,Seal Kit,17,4.9,95.86,A,B,True,15,22,-7,-119
+SKU-007,Filter,36,11.0,264.13,A,A,False,15,15,0,0
+SKU-008,Lubricant,4,9.6,91.85,B,D,True,22,50,-28,-112
+SKU-009,Fuse,2,13.3,146.22,B,E,True,22,70,-48,-96
+SKU-010,Bolt Kit,6,7.1,197.44,C,D,True,35,50,-15,-90
+SKU-011,Belt,4,1.9,103.09,D,D,False,50,50,0,0
+SKU-012,Fuse,29,10.7,272.16,B,A,True,22,15,7,203
+SKU-013,Fuse,18,11.4,269.56,A,C,True,15,35,-20,-360
+SKU-014,Filter,26,8.5,72.0,D,A,True,50,15,35,910
+SKU-015,Gasket,34,11.6,140.24,D,A,True,50,15,35,1190
+SKU-016,Bolt Kit,10,7.5,85.64,A,C,True,15,35,-20,-200
+SKU-017,Hydraulic Fluid,36,7.9,81.19,B,A,True,22,15,7,252
+SKU-018,Fuse,14,6.5,12.25,A,C,True,15,35,-20,-280
+SKU-019,Gasket,31,0.5,171.46,D,A,True,50,15,35,1085
+SKU-020,Hydraulic Fluid,15,1.7,141.74,E,B,True,70,22,48,720
+SKU-021,Bolt Kit,8,0.6,16.31,E,C,True,70,35,35,280
+SKU-022,O-Ring,14,9.6,79.46,C,C,False,35,35,0,0
+SKU-023,Seal Kit,23,4.8,254.5,A,B,True,15,22,-7,-161
+SKU-024,Gasket,21,7.7,68.6,A,C,True,15,35,-20,-420
+SKU-025,Sensor,16,13.6,42.28,C,C,False,35,35,0,0
+SKU-026,O-Ring,18,3.8,138.07,C,B,True,35,22,13,234
+SKU-027,Seal Kit,24,6.2,276.01,C,C,False,35,35,0,0
+SKU-028,Filter,26,11.4,69.29,D,A,True,50,15,35,910
+SKU-029,Lubricant,25,3.5,188.85,A,A,False,15,15,0,0
+SKU-030,Belt,29,1.2,213.73,D,A,True,50,15,35,1015
+SKU-031,Sensor,15,4.4,68.06,C,B,True,35,22,13,195
+SKU-032,Filter,1,2.5,204.44,A,E,True,15,70,-55,-55
+SKU-033,Bolt Kit,25,14.0,104.24,D,A,True,50,15,35,875
+SKU-034,Filter,7,12.1,177.78,D,D,False,50,50,0,0
+SKU-035,Lubricant,9,9.5,178.12,C,C,False,35,35,0,0
+SKU-036,Bolt Kit,24,13.1,150.95,A,C,True,15,35,-20,-480
+SKU-037,Sensor,1,12.1,27.1,C,E,True,35,70,-35,-35
+SKU-038,Lubricant,8,2.9,234.21,A,C,True,15,35,-20,-160
+SKU-039,Hydraulic Fluid,24,13.4,91.18,E,C,True,70,35,35,840
+SKU-040,Belt,11,8.1,53.85,B,C,True,22,35,-13,-143
+SKU-041,Sensor,17,12.1,13.34,B,C,True,22,35,-13,-221
+SKU-042,Hydraulic Fluid,8,13.5,166.27,B,C,True,22,35,-13,-104
+SKU-043,Seal Kit,35,4.8,190.36,C,A,True,35,15,20,700
+SKU-044,Sensor,35,1.7,6.61,E,A,True,70,15,55,1925
+SKU-045,Seal Kit,33,3.5,144.36,A,A,False,15,15,0,0
+SKU-046,Bolt Kit,5,6.5,64.97,D,D,False,50,50,0,0
+SKU-047,Hydraulic Fluid,39,12.3,181.36,A,A,False,15,15,0,0
+SKU-048,Belt,28,12.9,50.47,D,A,True,50,15,35,980
